@@ -1,0 +1,11 @@
+test_blank (test_pipeline.PipelineTests.test_blank) ... ok
+test_cleaning (test_pipeline.PipelineTests.test_cleaning) ... ok
+test_invalid_probs (test_pipeline.PipelineTests.test_invalid_probs) ... ok
+test_metrics (test_pipeline.PipelineTests.test_metrics) ... ok
+test_preprocess (test_pipeline.PipelineTests.test_preprocess) ... ok
+test_split (test_pipeline.PipelineTests.test_split) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.033s
+
+OK

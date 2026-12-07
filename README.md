@@ -1,1 +1,1 @@
-# Raghavarapu-Bala-Sri-Hari-task-int-2
+Download APTOS from https://www.kaggle.com/competitions/aptos2019-blindness-detection/data after accepting its rules. Extract train.csv here, and the training PNG files into train_images/. The public competition test set has no reference labels; this project makes its own held-out split from train.csv. Do not upload restricted images or identifiers to GitHub.

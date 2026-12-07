@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/*
+!data/README.md
+outputs/*.keras
+outputs/*predictions.csv
+outputs/*manifest.csv
+outputs/rejected_rows.csv
+*.zip
